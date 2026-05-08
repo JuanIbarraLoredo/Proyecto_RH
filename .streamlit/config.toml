@@ -1,0 +1,14 @@
+[theme]
+# Un azul cyan/neón brillante que resalta increíble en fondos oscuros
+primaryColor="#00c4cc"
+
+# Un fondo oscuro profundo, ideal para reducir la fatiga visual
+backgroundColor="#121212"
+
+# Un gris muy oscuro (un poco más claro que el fondo) para el panel lateral y las tarjetas
+secondaryBackgroundColor="#1e1e1e"
+
+# Un gris muy claro (casi blanco) para el texto, para que sea súper legible
+textColor="#e0e0e0"
+
+font="sans serif"
